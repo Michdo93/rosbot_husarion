@@ -13,4 +13,7 @@
   <node name="rosbot_spawn" pkg="gazebo_ros" type="spawn_model" output="screen"
    args="-urdf -param robot_description  -x $(arg x) -y $(arg y) -z $(arg z) -R $(arg roll) -P $(arg pitch) -Y $(arg yaw) -model rosbot" />
 
+
+  <include file="$(find rosbot_control)/launch/rosbot_control.launch"/>
+
 </launch>
