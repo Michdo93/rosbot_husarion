@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <include file="$(find rosbot_gazebo)/launch/start_world.launch"/>
+  <include file="$(find rosbot_gazebo)/launch/put_rosbot_in_world.launch"/>
+
+</launch>
