@@ -32,10 +32,11 @@
     <material>Gazebo/White</material>
   </gazebo>
 
+  <!--
   <gazebo reference="top">
     <material>Gazebo/Red</material>
   </gazebo>
-
+  -->
 
   <gazebo reference="laser">
     <material>Gazebo/Black</material>
