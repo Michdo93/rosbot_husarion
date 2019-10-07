@@ -34,8 +34,9 @@
     <visual name='base_link_visual'>
       <origin xyz="0 0 -0.02" rpy=" 1.5707 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/box.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/box.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="white"/>
     </visual>
 
   </link>
@@ -62,8 +63,9 @@
     <visual name='top'>
       <origin xyz="0 0 0.055" rpy=" 1.5707 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/upper.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/upper.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="red"/>
     </visual>
   </link>
 
@@ -71,7 +73,7 @@
     <collision name="collision">
       <origin xyz="0 0 0" rpy="0 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
       <surface>
         <friction>
@@ -85,8 +87,9 @@
     <visual name="front_left_wheel_visual">
       <origin xyz="0 0 0" rpy="0 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 1.5707 1.5707"/>
@@ -102,7 +105,7 @@
     <collision name="collision">
       <origin xyz="0 0 0" rpy="0 0 -1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
       <surface>
         <friction>
@@ -116,8 +119,9 @@
     <visual name="front_right_wheel_visual">
       <origin xyz="0 0 0" rpy="0 0 -1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 1.5707 1.5707"/>
@@ -133,7 +137,7 @@
     <collision name="collision">
       <origin xyz="0 0 0" rpy="0 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
       <surface>
         <friction>
@@ -147,8 +151,9 @@
     <visual name="rear_left_wheel_visual">
       <origin xyz="0 0 0" rpy="0 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 1.5707 1.5707"/>
@@ -164,7 +169,7 @@
     <collision name="collision">
       <origin xyz="0 0 0" rpy="0 0 -1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
       <surface>
         <friction>
@@ -178,8 +183,9 @@
     <visual name="rear_right_wheel_visual">
       <origin xyz="0 0 0" rpy="0 0 -1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/wheel.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/wheel.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 1.5707 1.5707"/>
@@ -287,8 +293,9 @@
     <visual>
       <origin xyz="-0.01 0 -0.03" rpy="1.5707 0 1.5707"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/astra.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/astra.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
 
     <inertial>
@@ -328,15 +335,16 @@
     <collision>
       <origin xyz="0 0 0.058" rpy="1.5707 0 4.71"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/rplidar.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/rplidar.stl" scale="0.001 0.001 0.001" />
       </geometry>
     </collision>
 
     <visual>
       <origin xyz="0 0 0.058" rpy="1.5707 0 4.71"/>
       <geometry>
-        <mesh filename="package://rosbot_description/meshes/rplidar.dae" scale="0.001 0.001 0.001" />
+        <mesh filename="package://rosbot_description/meshes/rplidar.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="black"/>
     </visual>
 
     <inertial>
