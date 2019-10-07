@@ -8,7 +8,7 @@
     <arg name="yaw" default="0.0"/>
 
 
-    <include file="$(find rosbot_description)/launch/rosbot_gazebo.launch">
+    <include file="$(find tutorial_pkg)/launch/tutorial_7_gazebo_rosbot.launch">
         <arg name="x" value="$(arg x)" />
         <arg name="y" value="$(arg y)" />
         <arg name="z" value="$(arg z)" />
